@@ -1,6 +1,6 @@
 * [概览](https://github.com/lazyboyl/websocket-spring-boot-starter/wiki/%E6%A6%82%E8%A7%88)
 * 用户指南
-  * 快速开始
+  * [快速开始](https://github.com/lazyboyl/websocket-spring-boot-starter/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
   * API指南
   * [例子](https://github.com/lazyboyl/websocket-spring-boot-starter/tree/master/vue-example)
 * 第三方文章和视频
