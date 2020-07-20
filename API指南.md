@@ -63,7 +63,7 @@ public class WebsocketSecurityImpl implements WebsocketSecurity {
     }
 }
 ```
-4、编写监听器
+# 4、编写监听器
 只需实现`WebSocketHandlerListenter`接口即可实现监听。
 ```java
 public class WebSocketHandlerListenterImpl implements WebSocketHandlerListenter {
