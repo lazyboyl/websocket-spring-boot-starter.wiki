@@ -1,5 +1,5 @@
 * 概览
-  * 用户指南
+* 用户指南
   * 快速开始
   * API指南
   * [例子](https://github.com/lazyboyl/websocket-spring-boot-starter/tree/master/vue-example)
